@@ -2,7 +2,7 @@
 
 **A structured, queryable climate science knowledge base with denial debunks, prediction tracking, lobbying exposure, and bias flagging.**
 
-215 entries | 1,646 key facts | 179 denial responses | 185 tracked predictions | 91 lobbying exposures | 109 bias flags
+222 entries | 1,742 key facts | 199 denial responses | 191 tracked predictions | 100 lobbying exposures | 115 bias flags
 
 ---
 
@@ -89,7 +89,7 @@ Unlike most climate resources, this database flags potential bias — including 
 
 ## Data Sources
 
-**195 entries** extracted from curated YouTube science channels:
+**195 entries** extracted from curated YouTube science channels (+ 27 research-fill entries):
 - [potholer54](https://www.youtube.com/@potholer54) — Denial debunking, source citation
 - [Climate Town](https://www.youtube.com/@ClimateTown) — Corporate lobbying, greenwashing
 - [Count Everything](https://www.youtube.com/@counteverything) — Data-heavy impacts
@@ -101,8 +101,8 @@ Unlike most climate resources, this database flags potential bias — including 
 - [Simon Clark](https://www.youtube.com/@SimonClark) — Atmospheric physics
 - [PBS Terra](https://www.youtube.com/@pbsterra) — Journalism
 
-**20 research-fill entries** compiled from peer-reviewed literature to close coverage gaps:
-Mass extinctions, PETM, planetary boundaries, Thwaites glacier, temperature datasets, GCMs, ocean acidification, Amazon dieback, Koch dark money, habitat fragmentation, ecosystem services, IPCC process, cascading tipping points, attribution science, RCP/SSP scenarios, aerosol masking, water crisis, methane.
+**27 research-fill entries** compiled from peer-reviewed literature to close coverage gaps:
+Mass extinctions, PETM, planetary boundaries, Thwaites glacier, temperature datasets, GCMs, ocean acidification, Amazon dieback, Koch dark money, habitat fragmentation, ecosystem services, IPCC process, cascading tipping points, attribution science, RCP/SSP scenarios, aerosol masking, water crisis, methane, nuclear vs fossil death toll, health mortality from pollution, storm intensification, ocean-atmosphere CO2 dynamics, biodiversity economic value, jailed UK climate protesters, corporate profit vs public health.
 
 ## Schema
 
@@ -167,14 +167,14 @@ print(f"{len(amoc)} entries about AMOC")
 
 ## Stats at a Glance
 
-- **215** total entries
-- **1,646** individual key facts
-- **179** denial claim/response pairs
-- **185** tracked predictions with outcome status
-- **91** documented lobbying exposures
-- **109** bias flags (including pro-climate source bias)
-- **848+** unique searchable tags
-- **10** YouTube channels + 20 research-fill entries from peer-reviewed literature
+- **222** total entries
+- **1,742** individual key facts
+- **199** denial claim/response pairs
+- **191** tracked predictions with outcome status
+- **100** documented lobbying exposures
+- **115** bias flags (including pro-climate source bias)
+- **965** unique searchable tags
+- **10** YouTube channels + 27 research-fill entries from peer-reviewed literature
 
 ## Contributing
 
