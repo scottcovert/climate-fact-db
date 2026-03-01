@@ -2,7 +2,7 @@
 
 **A structured, queryable climate science knowledge base with denial debunks, prediction tracking, lobbying exposure, and bias flagging.**
 
-207 entries | 1,531 key facts | 155 denial responses | 160 tracked predictions | 85 lobbying exposures | 106 bias flags
+215 entries | 1,646 key facts | 179 denial responses | 185 tracked predictions | 91 lobbying exposures | 109 bias flags
 
 ---
 
@@ -78,11 +78,14 @@ Unlike most climate resources, this database flags potential bias — including 
 | Tipping Points | AMOC, Greenland, permafrost, Thwaites, Amazon, cascades | Strong |
 | Fossil Fuel Lobbying | Exxon, Koch network, think tanks, dark money, greenwashing | Strong |
 | Predictions vs Reality | Hansen, IPCC projections, "faster than expected" pattern | Strong |
-| Biodiversity Loss | Extinction rates, insect decline, 6th extinction framing | Moderate-Strong |
-| Scientific Methodology | How models work, GCMs, CMIP6, peer review, datasets | Moderate-Strong |
-| Data Sources | Five temperature datasets, Keeling Curve, ice cores, Argo | Moderate-Strong |
-| Extinction History | Big Five mass extinctions, PETM, Permian deep dive | Moderate |
-| Planetary Boundaries | Rockstrom framework, 6 of 9 crossed, novel entities | Moderate |
+| Biodiversity Loss | Extinction rates, insect decline, 6th extinction, habitat fragmentation | Strong |
+| Scientific Methodology | GCMs, CMIP6, IPCC process, attribution science, RCP/SSP scenarios | Strong |
+| Data Sources | Five temperature datasets, Keeling Curve, ice cores, Argo | Strong |
+| Extinction History | Big Five mass extinctions, PETM, Permian deep dive | Strong |
+| Planetary Boundaries | Rockstrom framework, 6 of 9 crossed, novel entities | Strong |
+| Aerosol Masking | Global dimming, IMO 2020, unmasking risk, geoengineering | Strong |
+| Water Crisis | Groundwater depletion, Ogallala, Colorado River, glacial melt | Strong |
+| Methane | 80x potency, satellite detection, permafrost, livestock, leaks | Strong |
 
 ## Data Sources
 
@@ -98,8 +101,8 @@ Unlike most climate resources, this database flags potential bias — including 
 - [Simon Clark](https://www.youtube.com/@SimonClark) — Atmospheric physics
 - [PBS Terra](https://www.youtube.com/@pbsterra) — Journalism
 
-**12 research-fill entries** compiled from peer-reviewed literature to close coverage gaps:
-Mass extinctions, PETM, planetary boundaries, Thwaites glacier, temperature datasets, GCMs, ocean acidification, Amazon dieback, Koch dark money network.
+**20 research-fill entries** compiled from peer-reviewed literature to close coverage gaps:
+Mass extinctions, PETM, planetary boundaries, Thwaites glacier, temperature datasets, GCMs, ocean acidification, Amazon dieback, Koch dark money, habitat fragmentation, ecosystem services, IPCC process, cascading tipping points, attribution science, RCP/SSP scenarios, aerosol masking, water crisis, methane.
 
 ## Schema
 
@@ -164,14 +167,14 @@ print(f"{len(amoc)} entries about AMOC")
 
 ## Stats at a Glance
 
-- **207** total entries
-- **1,531** individual key facts
-- **155** denial claim/response pairs
-- **160** tracked predictions with outcome status
-- **85** documented lobbying exposures
-- **106** bias flags (including pro-climate source bias)
-- **848** unique searchable tags
-- **10** YouTube channels + peer-reviewed literature
+- **215** total entries
+- **1,646** individual key facts
+- **179** denial claim/response pairs
+- **185** tracked predictions with outcome status
+- **91** documented lobbying exposures
+- **109** bias flags (including pro-climate source bias)
+- **848+** unique searchable tags
+- **10** YouTube channels + 20 research-fill entries from peer-reviewed literature
 
 ## Contributing
 
